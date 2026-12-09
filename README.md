@@ -12,15 +12,6 @@
 
 ## 📊 Estadísticas de GitHub
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Julianidiego&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&locale=es" alt="Estadísticas de GitHub de Diego Hernán Juliani"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Julianidiego&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=es" alt="Lenguajes más usados por Diego"/>
-
-</div>
-
-<div align="center">
-
-[![Racha de GitHub](https://streak-stats.demolab.com?user=Julianidiego&theme=tokyonight&hide_border=true&locale=es&mode=weekly)](https://git.io/streak-stats)
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=julianidiego&layout=compact)
 
 </div>
