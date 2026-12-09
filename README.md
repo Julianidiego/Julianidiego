@@ -1,7 +1,6 @@
 # Hi there, I'm Diego 👋
 
-[![committers.top badge](https://user-badge.committers.top/argentina_public/USERNAME.svg)](https://user-badge.committers.top/argentina_public/Julianidiego)
-
+[![committers.top badge](https://user-badge.committers.top/argentina_public/Julianidiego.svg)](https://user-badge.committers.top/argentina_public/Julianidiego)
 
 <a href="https://certdirectory.io/profile/diego-hernan-juliani?utm_source=github&utm_medium=readme">
   <picture>
@@ -12,6 +11,4 @@
 
 ## 📊 Estadísticas de GitHub
 
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=julianidiego&layout=compact)
-
-</div>
+![Lenguajes más usados](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Julianidiego&layout=compact)
